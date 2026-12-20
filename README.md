@@ -11,10 +11,6 @@ and a physical USB drive is part of every normal unlock.
 
 </div>
 
-> [!WARNING]
-> **Experimental · Synthetic data only**  
-> VAULTIC has not completed an independent security review. Use made-up entries and test files only. Keep real passwords, keys and recovery codes out of this build.
-
 ## How it works
 
 VAULTIC stores your records and attachments in an encrypted local vault. You can create, search and unlock it without a cloud account or internet connection.
@@ -56,9 +52,6 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\VAULTIC-Setup-x64.exe"
 Compare the entire `Hash` value with the published SHA-256 value. A matching hash checks that the downloaded file matches the referenced build. It does not verify the publisher’s identity.
 
 </details>
-
-> [!NOTE]
-> **Upgrading from OBSCURA?** The installed upgrade from OBSCURA 0.26.0 has not been verified on Windows. Preserve your existing vault, USB packages and backups before upgrading. Some folders and the executable retain the OBSCURA name for compatibility.
 
 ## Recovery
 
